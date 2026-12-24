@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Clínica Sèra — Estética Avançada nos Jardins, São Paulo</title>
+  <meta name="description" content="Clínica boutique de estética avançada e dermatologia estética nos Jardins, São Paulo. Protocolos faciais, injetáveis naturais, tecnologias de colágeno e cuidados corporais personalizados.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%238F5D46'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='36' fill='%23FAF7F2'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#topo" class="brand" id="brand-logo" aria-label="Clínica Sèra — Início">
+        <span class="brand__name">SÈRA</span>
+        <span class="brand__sub">Estética Avançada</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#tratamentos" class="site-nav__link">Tratamentos</a>
+        <a href="#metodo" class="site-nav__link">Nosso Método</a>
+        <a href="#depoimentos" class="site-nav__link">Depoimentos</a>
+        <a href="#duvidas" class="site-nav__link">Dúvidas</a>
+        <a href="#agendamento" class="site-nav__link">Contato</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button type="button" class="btn btn--primary btn--sm header-cta" id="open-booking-header">
+          Agendar avaliação
+        </button>
+        <button type="button" class="menu-toggle" id="open-mobile-nav" aria-label="Abrir menu de navegação" aria-controls="mobile-nav-dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero -->
+    <section id="topo" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow">Jardins · São Paulo</span>
+          <h1 class="display-title hero__title">
+            Beleza serena, <span class="display-italic">guiada pela ciência</span> da pele.
+          </h1>
+          <p class="lead hero__subtitle">
+            Protocolos faciais, bioestimulação e tecnologias de última geração desenhados sob medida para realçar sua expressão natural — sem exageros e com rigor médico.
+          </p>
+
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary" id="open-booking-hero">
+              Agendar avaliação personalizada
+            </button>
+            <a href="#tratamentos" class="btn btn--secondary" id="hero-view-treatments">
+              Explorar tratamentos
+            </a>
+          </div>
+
+          <dl class="hero__metrics" aria-label="Indicadores da clínica">
+            <div>
+              <dt class="metric__label">Anos em estética médica e dermatologia</dt>
+              <dd class="metric__value">12+</dd>
+            </div>
+            <div>
+              <dt class="metric__label">Protocolos faciais e corporais realizados</dt>
+              <dd class="metric__value">4.800+</dd>
+            </div>
+            <div>
+              <dt class="metric__label">Avaliação média das pacientes</dt>
+              <dd class="metric__value">4,9/5</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero__visual">
+          <div class="hero__frame">
+            <img
+              src="assets/hero-clinic.jpg"
+              alt="Paciente com pele natural e luminosa sob luz suave da manhã na Clínica Sèra"
+              class="hero__img"
+              width="840"
+              height="1120"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="hero__caption">
+            <span class="hero__caption-doctor">Dra. Clara Mendonça</span>
+            <span>Direção Médica · CRM-SP 184.920</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Treatments -->
+    <section id="tratamentos" class="section section--alt" aria-labelledby="tratamentos-titulo">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Catálogo Clínico</span>
+            <h2 id="tratamentos-titulo" class="section-title">Protocolos selecionados para resultados sutis e duradouros</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar tratamentos por categoria">
+            <button type="button" class="filter-btn" id="filter-todos" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-btn" id="filter-facial" data-filter="facial" aria-pressed="false">Facial</button>
+            <button type="button" class="filter-btn" id="filter-injetaveis" data-filter="injetaveis" aria-pressed="false">Injetáveis</button>
+            <button type="button" class="filter-btn" id="filter-tecnologias" data-filter="tecnologias" aria-pressed="false">Tecnologias</button>
+            <button type="button" class="filter-btn" id="filter-corporal" data-filter="corporal" aria-pressed="false">Corporal</button>
+          </div>
+        </div>
+
+        <p id="treatments-status" class="treatments-status" aria-live="polite">Exibindo 6 tratamentos</p>
+
+        <div id="treatments-grid" class="treatments-grid">
+          <article class="treatment-card reveal-item" data-category="facial">
+            <div class="treatment-card__meta">
+              <span class="treatment-card__category">Facial</span>
+              <span class="treatment-card__duration">75 min</span>
+            </div>
+            <h3 class="treatment-card__title">Limpeza de Pele Botânica</h3>
+            <p class="treatment-card__desc">
+              Higienização profunda com extração suave, ativos calmantes de camomila e niacinamida, finalizada com máscara mineral refrescante.
+            </p>
+            <p class="treatment-card__indication"><strong>Indicação:</strong> poros dilatados, textura irregular e pele sensibilizada.</p>
+            <div class="treatment-card__footer">
+              <button type="button" class="btn btn--ghost" id="book-limpeza-botanica" data-book-treatment="Limpeza de Pele Botânica">
+                Agendar avaliação
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal-item" data-category="facial">
+            <div class="treatment-card__meta">
+              <span class="treatment-card__category">Facial</span>
+              <span class="treatment-card__duration">60 min</span>
+            </div>
+            <h3 class="treatment-card__title">Protocolo Glass Skin</h3>
+            <p class="treatment-card__desc">
+              Combinação de peeling enzimático delicado, infusão de ácido hialurônico de baixo peso e LED fotobiomodulador para viço imediato.
+            </p>
+            <p class="treatment-card__indication"><strong>Indicação:</strong> pele opaca, ressecamento fino e preparo pré-evento.</p>
+            <div class="treatment-card__footer">
+              <button type="button" class="btn btn--ghost" id="book-glass-skin" data-book-treatment="Protocolo Glass Skin">
+                Agendar avaliação
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal-item" data-category="injetaveis">
+            <div class="treatment-card__meta">
+              <span class="treatment-card__category">Injetáveis</span>
+              <span class="treatment-card__duration">40 min</span>
+            </div>
+            <h3 class="treatment-card__title">Toxina Botulínica Natural</h3>
+            <p class="treatment-card__desc">
+              Aplicação estratégica em microdoses para suavizar linhas de expressão na testa, glabela e área dos olhos preservando o movimento facial.
+            </p>
+            <p class="treatment-card__indication"><strong>Indicação:</strong> prevenção e atenuação de marcas dinâmicas com aspecto descansado.</p>
+            <div class="treatment-card__footer">
+              <button type="button" class="btn btn--ghost" id="book-toxina" data-book-treatment="Toxina Botulínica Natural">
+                Agendar avaliação
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal-item" data-category="injetaveis">
+            <div class="treatment-card__meta">
+              <span class="treatment-card__category">Injetáveis</span>
+              <span class="treatment-card__duration">50 min</span>
+            </div>
+            <h3 class="treatment-card__title">Bioestimuladores de Colágeno</h3>
+            <p class="treatment-card__desc">
+              Estímulo progressivo da produção própria de colágeno tipo I e III, devolvendo firmeza, densidade dérmica e contorno suave sem volume excessivo.
+            </p>
+            <p class="treatment-card__indication"><strong>Indicação:</strong> flacidez leve a moderada no rosto, pescoço e colo.</p>
+            <div class="treatment-card__footer">
+              <button type="button" class="btn btn--ghost" id="book-bioestimuladores" data-book-treatment="Bioestimuladores de Colágeno">
+                Agendar avaliação
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal-item" data-category="tecnologias">
+            <div class="treatment-card__meta">
+              <span class="treatment-card__category">Tecnologias</span>
+              <span class="treatment-card__duration">60 min</span>
+            </div>
+            <h3 class="treatment-card__title">Ultrassom Microfocado</h3>
+            <p class="treatment-card__desc">
+              Energia acústica de alta precisão que atua nas camadas profundas da sustentação facial, promovendo efeito lifting gradual sem cortes ou afastamento.
+            </p>
+            <p class="treatment-card__indication"><strong>Indicação:</strong> definição do contorno mandibular e elevação da sobrancelha.</p>
+            <div class="treatment-card__footer">
+              <button type="button" class="btn btn--ghost" id="book-ultrassom" data-book-treatment="Ultrassom Microfocado">
+                Agendar avaliação
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal-item" data-category="corporal">
+            <div class="treatment-card__meta">
+              <span class="treatment-card__category">Corporal</span>
+              <span class="treatment-card__duration">60 min</span>
+            </div>
+            <h3 class="treatment-card__title">Drenagem Esculpida &amp; Firmeza</h3>
+            <p class="treatment-card__desc">
+              Manobras manuais lentas combinadas à radiofrequência multipolar para reduzir retenção de líquidos e melhorar a elasticidade tecidual.
+            </p>
+            <p class="treatment-card__indication"><strong>Indicação:</strong> inchaço, sensação de peso e cuidados pós-viagem ou pós-operatório.</p>
+            <div class="treatment-card__footer">
+              <button type="button" class="btn btn--ghost" id="book-corporal" data-book-treatment="Drenagem Esculpida & Firmeza">
+                Agendar avaliação
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Method -->
+    <section id="metodo" class="section" aria-labelledby="metodo-titulo">
+      <div class="container method__grid">
+        <div class="method__gallery reveal-item">
+          <figure class="method__figure">
+            <img
+              src="assets/clinic-interior.jpg"
+              alt="Recepção minimalista da Clínica Sèra com bancada de travertino, paredes em cal suave e luz natural"
+              width="880"
+              height="660"
+              loading="lazy"
+            >
+          </figure>
+          <figure class="method__figure method__figure--offset">
+            <img
+              src="assets/facial-treatment.jpg"
+              alt="Detalhe de ritual facial com sérum em frasco âmbar, toalhas de linho e bandeja de pedra travertino"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+          </figure>
+        </div>
+
+        <div class="reveal-item">
+          <span class="eyebrow">Nosso Método</span>
+          <h2 id="metodo-titulo" class="section-title">Cuidado pensado como um ritual médico de precisão</h2>
+          <p class="lead method__intro">
+            Cada rosto tem proporções, ritmo de envelhecimento e histórico únicos. Em vez de pacotes prontos, construímos planos anuais enxutos que respeitam a biologia da sua pele e o tempo da sua rotina.
+          </p>
+
+          <ol class="method-steps">
+            <li class="method-step">
+              <span class="method-step__num">01</span>
+              <div>
+                <h3 class="method-step__title">Diagnóstico Clínico</h3>
+                <p class="method-step__desc">
+                  Consulta individual de 45 minutos com mapeamento de textura, manchas, elasticidade e hábitos de skincare.
+                </p>
+              </div>
+            </li>
+            <li class="method-step">
+              <span class="method-step__num">02</span>
+              <div>
+                <h3 class="method-step__title">Plano Sob Medida</h3>
+                <p class="method-step__desc">
+                  Cronograma claro de sessões, tecnologias e produtos de manutenção em casa, com expectativas realistas e transparência total.
+                </p>
+              </div>
+            </li>
+            <li class="method-step">
+              <span class="method-step__num">03</span>
+              <div>
+                <h3 class="method-step__title">Acompanhamento Contínuo</h3>
+                <p class="method-step__desc">
+                  Retorno médico programado após cada protocolo para avaliar a resposta tecidual e ajustar o cuidado ao longo das estações.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="director-note">
+            <span class="director-note__name">Dra. Clara Mendonça</span>
+            <span class="director-note__creds">Médica Dermatologista · CRM-SP 184.920 · RQE 96.412</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="depoimentos" class="section section--alt" aria-labelledby="depoimentos-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Experiências Reais</span>
+          <h2 id="depoimentos-titulo" class="section-title">Quem escolhe a Sèra percebe a diferença nos detalhes</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal-item">
+            <blockquote class="testimonial-card__quote">
+              “Queria suavizar a expressão cansada sem perder quem eu sou. A equipe me ouviu com calma e o resultado ficou tão natural que minhas amigas só perguntaram se eu tinha voltado de férias.”
+            </blockquote>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Camila Nogueira</span>
+              <span class="testimonial-card__service">Toxina Botulínica Natural · Itaim Bibi</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-item">
+            <blockquote class="testimonial-card__quote">
+              “O ambiente já desacelera a gente assim que entra. Fiz o ciclo de bioestimuladores com ultrassom microfocado e, três meses depois, senti minha pele mais firme do que há anos.”
+            </blockquote>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Fernanda Albuquerque</span>
+              <span class="testimonial-card__service">Bioestimuladores &amp; Ultrassom · Jardins</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-item">
+            <blockquote class="testimonial-card__quote">
+              “Nunca me senti pressionada a fazer mais do que eu precisava. Pelo contrário: a Dra. Clara enxugou minha rotina de casa e indicou apenas o protocolo que fazia sentido para minha pele.”
+            </blockquote>
+            <div class="testimonial-card__author">
+              <span class="testimonial-card__name">Mariana Peixoto</span>
+              <span class="testimonial-card__service">Protocolo Glass Skin · Pinheiros</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="duvidas" class="section" aria-labelledby="duvidas-titulo">
+      <div class="container faq-layout">
+        <div class="reveal-item">
+          <span class="eyebrow">Dúvidas Frequentes</span>
+          <h2 id="duvidas-titulo" class="section-title">Respostas diretas antes da sua primeira visita</h2>
+          <p class="lead" style="margin-top: 1rem;">
+            Ainda ficou com alguma pergunta sobre preparo, tempo de recuperação ou combinação de protocolos? Nossa equipe médica responde tudo na avaliação.
+          </p>
+        </div>
+
+        <div class="faq-list reveal-item">
+          <details class="faq-item">
+            <summary>Como funciona a primeira avaliação na Clínica Sèra?</summary>
+            <div class="faq-answer">
+              <p>
+                A consulta dura cerca de 45 minutos. Avaliamos histórico dermatológico, qualidade da pele, rotina de cuidados em casa e objetivos pessoais. Ao final, você recebe um plano escrito com prioridades, intervalos e investimento estimado.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Os procedimentos exigem afastamento do trabalho?</summary>
+            <div class="faq-answer">
+              <p>
+                A maioria dos protocolos — como toxina botulínica, ultrassom microfocado e tratamentos faciais — permite retomar as atividades no mesmo dia, com apenas cuidados simples como proteção solar e pausa de exercícios intensos por 24 horas quando indicado.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Em quanto tempo os resultados aparecem?</summary>
+            <div class="faq-answer">
+              <p>
+                Os cuidados de viço e hidratação já são visíveis na saída da clínica. A toxina botulínica começa a agir entre 3 e 5 dias (com efeito pleno em 14 dias), enquanto bioestimuladores e ultrassom evoluem gradualmente entre 30 e 90 dias.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Qual é o intervalo recomendado para manutenção?</summary>
+            <div class="faq-answer">
+              <p>
+                Varia conforme o metabolismo e o protocolo: rituais faciais costumam ser mensais, toxina botulínica a cada 4 a 6 meses e tecnologias de colágeno ou bioestimuladores seguem ciclos anuais acompanhados em retorno.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quais formas de pagamento a clínica aceita?</summary>
+            <div class="faq-answer">
+              <p>
+                Aceitamos Pix, transferência, cartões de débito e crédito com parcelamento em até 6x para planos de tratamento completos. A consulta de avaliação pode ser abatida no valor do protocolo escolhido em até 15 dias.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Contact -->
+    <section id="agendamento" class="section section--alt" aria-labelledby="agendamento-titulo">
+      <div class="container booking-section__grid">
+        <div class="reveal-item">
+          <span class="eyebrow">Agende sua Visita</span>
+          <h2 id="agendamento-titulo" class="section-title">Um momento reservado para cuidar de você</h2>
+          <p class="lead" style="margin-top: 1rem;">
+            Envie sua preferência de data e período. Nossa concierge clínica retorna pelo WhatsApp em até 2 horas úteis para confirmar o horário ideal.
+          </p>
+
+          <dl class="contact-list">
+            <div>
+              <dt class="contact-item__label">Endereço</dt>
+              <dd class="contact-item__value">Rua Melo Alves, 482 — Jardins, São Paulo · SP</dd>
+            </div>
+            <div>
+              <dt class="contact-item__label">Horário de Atendimento</dt>
+              <dd class="contact-item__value">Segunda a Sexta, 09h às 20h · Sábados, 09h às 15h</dd>
+            </div>
+            <div>
+              <dt class="contact-item__label">WhatsApp &amp; Telefone</dt>
+              <dd class="contact-item__value">
+                <a href="tel:+5511998427100" class="contact-item__link">(11) 99842-7100</a>
+              </dd>
+            </div>
+            <div>
+              <dt class="contact-item__label">E-mail</dt>
+              <dd class="contact-item__value">
+                <a href="mailto:contato@clinicasera.com.br" class="contact-item__link">contato@clinicasera.com.br</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="booking-panel reveal-item">
+          <h3 class="booking-panel__title">Solicitar pré-agendamento</h3>
+          <p class="booking-panel__subtitle">Sem compromisso. Confirmamos disponibilidade antes de reservar sua sala.</p>
+
+          <form id="inline-booking-form" class="booking-form" novalidate data-confirmation="inline-confirmation">
+            <div class="field">
+              <label for="inline-name">Nome completo</label>
+              <span id="inline-name-hint" class="hint">Como prefere ser chamada na recepção</span>
+              <input
+                type="text"
+                id="inline-name"
+                name="name"
+                required
+                minlength="3"
+                autocomplete="name"
+                aria-describedby="inline-name-hint"
+                data-error="inline-name-error"
+                placeholder="Ex.: Beatriz Almeida"
+              >
+              <div id="inline-name-error" class="error-msg">
+                <span class="error-icon" role="img" aria-label="Erro">!</span>
+                <span>Informe seu nome completo (mínimo 3 letras).</span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--two">
+              <div class="field">
+                <label for="inline-phone">WhatsApp</label>
+                <span id="inline-phone-hint" class="hint">Formato: (11) 99999-9999</span>
+                <input
+                  type="tel"
+                  id="inline-phone"
+                  name="phone"
+                  required
+                  autocomplete="tel"
+                  inputmode="tel"
+                  pattern="^\(\d{2}\)\s?\d{4,5}-\d{4}$"
+                  aria-describedby="inline-phone-hint"
+                  data-error="inline-phone-error"
+                  placeholder="(11) 99999-9999"
+                >
+                <div id="inline-phone-error" class="error-msg">
+                  <span class="error-icon" role="img" aria-label="Erro">!</span>
+                  <span>Digite um telefone com DDD no formato (11) 99999-9999.</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inline-date">Data preferencial</label>
+                <span id="inline-date-hint" class="hint">Escolha uma data a partir de hoje</span>
+                <input
+                  type="date"
+                  id="inline-date"
+                  name="date"
+                  required
+                  aria-describedby="inline-date-hint"
+                  data-error="inline-date-error"
+                >
+                <div id="inline-date-error" class="error-msg">
+                  <span class="error-icon" role="img" aria-label="Erro">!</span>
+                  <span>Selecione uma data válida para sua avaliação.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inline-treatment">Tratamento de interesse</label>
+              <select
+                id="inline-treatment"
+                name="treatment"
+                required
+                data-error="inline-treatment-error"
+              >
+                <option value="">Selecione uma opção</option>
+                <option value="Avaliação Médica Completa">Avaliação Médica Completa</option>
+                <option value="Limpeza de Pele Botânica">Limpeza de Pele Botânica</option>
+                <option value="Protocolo Glass Skin">Protocolo Glass Skin</option>
+                <option value="Toxina Botulínica Natural">Toxina Botulínica Natural</option>
+                <option value="Bioestimuladores de Colágeno">Bioestimuladores de Colágeno</option>
+                <option value="Ultrassom Microfocado">Ultrassom Microfocado</option>
+                <option value="Drenagem Esculpida & Firmeza">Drenagem Esculpida &amp; Firmeza</option>
+              </select>
+              <div id="inline-treatment-error" class="error-msg">
+                <span class="error-icon" role="img" aria-label="Erro">!</span>
+                <span>Escolha o tratamento ou avaliação desejada.</span>
+              </div>
+            </div>
+
+            <fieldset class="field-set">
+              <legend>Período preferido</legend>
+              <div class="period-group">
+                <label class="period-option">
+                  <input type="radio" name="period" value="Manhã" checked>
+                  <span>Manhã</span>
+                </label>
+                <label class="period-option">
+                  <input type="radio" name="period" value="Tarde">
+                  <span>Tarde</span>
+                </label>
+                <label class="period-option">
+                  <input type="radio" name="period" value="Noite">
+                  <span>Noite</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn--primary" id="inline-submit-btn">
+              Confirmar solicitação
+            </button>
+
+            <p class="form-disclaimer">
+              Seus dados são utilizados exclusivamente para retorno do agendamento, em conformidade com a LGPD.
+            </p>
+          </form>
+
+          <div id="inline-confirmation" class="confirmation-panel" hidden tabindex="-1">
+            <span class="confirmation-panel__badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5"></path>
+              </svg>
+              Solicitação registrada
+            </span>
+            <h4 class="confirmation-panel__title">Recebemos seu pré-agendamento</h4>
+            <p class="confirmation-panel__text">
+              Este é um envio demonstrativo. Copie a mensagem pronta abaixo caso deseje enviar diretamente pelo WhatsApp.
+            </p>
+            <dl class="confirmation-summary" data-summary></dl>
+            <div class="confirmation-actions">
+              <button type="button" class="btn btn--primary btn--sm" data-copy-whatsapp id="inline-copy-btn">
+                Copiar mensagem para WhatsApp
+              </button>
+              <button type="button" class="btn btn--secondary btn--sm" data-reset-booking id="inline-reset-btn">
+                Fazer novo agendamento
+              </button>
+            </div>
+            <p class="copy-feedback" data-copy-feedback aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="#topo" class="brand" aria-label="Clínica Sèra — Voltar ao topo">
+            <span class="brand__name">SÈRA</span>
+            <span class="brand__sub">Estética Avançada</span>
+          </a>
+          <p class="footer__about">
+            Dermatologia estética e rituais de cuidado integrados nos Jardins, com foco em naturalidade, segurança clínica e acolhimento.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Navegação</h3>
+          <ul class="footer__list">
+            <li><a href="#tratamentos">Tratamentos</a></li>
+            <li><a href="#metodo">Nosso Método</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#duvidas">Dúvidas Frequentes</a></li>
+            <li><a href="#agendamento">Agendamento</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Clínica</h3>
+          <ul class="footer__list">
+            <li>Rua Melo Alves, 482 — Jardins</li>
+            <li>São Paulo · SP — 01417-010</li>
+            <li><a href="tel:+5511998427100">(11) 99842-7100</a></li>
+            <li><a href="mailto:contato@clinicasera.com.br">contato@clinicasera.com.br</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Clínica Sèra Estética Avançada. Todos os direitos reservados.</span>
+        <span>Responsável Técnica: Dra. Clara Mendonça · CRM-SP 184.920</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog: Booking -->
+  <dialog id="booking-dialog" class="booking-dialog" closedby="any" aria-labelledby="booking-dialog-title">
+    <div class="dialog__header">
+      <div>
+        <h1 id="booking-dialog-title" class="dialog__title">Agendar avaliação</h1>
+        <p class="dialog__subtitle">Escolha o tratamento e sua preferência de horário nos Jardins.</p>
+      </div>
+      <button type="button" class="dialog__close" id="close-booking-dialog" aria-label="Fechar janela de agendamento">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="dialog__body">
+      <form id="modal-booking-form" class="booking-form" novalidate data-confirmation="modal-confirmation">
+        <div class="field">
+          <label for="modal-name">Nome completo</label>
+          <span id="modal-name-hint" class="hint">Como prefere ser chamada na recepção</span>
+          <input
+            type="text"
+            id="modal-name"
+            name="name"
+            required
+            minlength="3"
+            autocomplete="name"
+            autofocus
+            aria-describedby="modal-name-hint"
+            data-error="modal-name-error"
+            placeholder="Ex.: Beatriz Almeida"
+          >
+          <div id="modal-name-error" class="error-msg">
+            <span class="error-icon" role="img" aria-label="Erro">!</span>
+            <span>Informe seu nome completo (mínimo 3 letras).</span>
+          </div>
+        </div>
+
+        <div class="form-row form-row--two">
+          <div class="field">
+            <label for="modal-phone">WhatsApp</label>
+            <span id="modal-phone-hint" class="hint">Formato: (11) 99999-9999</span>
+            <input
+              type="tel"
+              id="modal-phone"
+              name="phone"
+              required
+              autocomplete="tel"
+              inputmode="tel"
+              pattern="^\(\d{2}\)\s?\d{4,5}-\d{4}$"
+              aria-describedby="modal-phone-hint"
+              data-error="modal-phone-error"
+              placeholder="(11) 99999-9999"
+            >
+            <div id="modal-phone-error" class="error-msg">
+              <span class="error-icon" role="img" aria-label="Erro">!</span>
+              <span>Digite um telefone com DDD no formato (11) 99999-9999.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="modal-date">Data preferencial</label>
+            <span id="modal-date-hint" class="hint">A partir de hoje</span>
+            <input
+              type="date"
+              id="modal-date"
+              name="date"
+              required
+              aria-describedby="modal-date-hint"
+              data-error="modal-date-error"
+            >
+            <div id="modal-date-error" class="error-msg">
+              <span class="error-icon" role="img" aria-label="Erro">!</span>
+              <span>Selecione uma data válida para sua avaliação.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="modal-treatment">Tratamento de interesse</label>
+          <select
+            id="modal-treatment"
+            name="treatment"
+            required
+            data-error="modal-treatment-error"
+          >
+            <option value="">Selecione uma opção</option>
+            <option value="Avaliação Médica Completa">Avaliação Médica Completa</option>
+            <option value="Limpeza de Pele Botânica">Limpeza de Pele Botânica</option>
+            <option value="Protocolo Glass Skin">Protocolo Glass Skin</option>
+            <option value="Toxina Botulínica Natural">Toxina Botulínica Natural</option>
+            <option value="Bioestimuladores de Colágeno">Bioestimuladores de Colágeno</option>
+            <option value="Ultrassom Microfocado">Ultrassom Microfocado</option>
+            <option value="Drenagem Esculpida & Firmeza">Drenagem Esculpida &amp; Firmeza</option>
+          </select>
+          <div id="modal-treatment-error" class="error-msg">
+            <span class="error-icon" role="img" aria-label="Erro">!</span>
+            <span>Escolha o tratamento ou avaliação desejada.</span>
+          </div>
+        </div>
+
+        <fieldset class="field-set">
+          <legend>Período preferido</legend>
+          <div class="period-group">
+            <label class="period-option">
+              <input type="radio" name="period" value="Manhã" checked>
+              <span>Manhã</span>
+            </label>
+            <label class="period-option">
+              <input type="radio" name="period" value="Tarde">
+              <span>Tarde</span>
+            </label>
+            <label class="period-option">
+              <input type="radio" name="period" value="Noite">
+              <span>Noite</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn btn--primary" id="modal-submit-btn">
+          Confirmar solicitação
+        </button>
+      </form>
+
+      <div id="modal-confirmation" class="confirmation-panel" hidden tabindex="-1">
+        <span class="confirmation-panel__badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"></path>
+          </svg>
+          Solicitação registrada
+        </span>
+        <h2 class="confirmation-panel__title">Horário pré-reservado</h2>
+        <p class="confirmation-panel__text">
+          Este envio é demonstrativo. Você pode copiar o resumo pronto abaixo para enviar à recepção pelo WhatsApp.
+        </p>
+        <dl class="confirmation-summary" data-summary></dl>
+        <div class="confirmation-actions">
+          <button type="button" class="btn btn--primary btn--sm" data-copy-whatsapp id="modal-copy-btn">
+            Copiar mensagem para WhatsApp
+          </button>
+          <button type="button" class="btn btn--secondary btn--sm" data-reset-booking id="modal-reset-btn">
+            Novo agendamento
+          </button>
+        </div>
+        <p class="copy-feedback" data-copy-feedback aria-live="polite"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Modal Dialog: Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="dialog__header">
+      <div>
+        <h1 id="mobile-nav-title" class="dialog__title">Menu</h1>
+        <p class="dialog__subtitle">Clínica Sèra · Jardins</p>
+      </div>
+      <button type="button" class="dialog__close" id="close-mobile-nav" autofocus aria-label="Fechar menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav__links" aria-label="Menu móvel">
+      <a href="#tratamentos" class="mobile-nav__link">Tratamentos</a>
+      <a href="#metodo" class="mobile-nav__link">Nosso Método</a>
+      <a href="#depoimentos" class="mobile-nav__link">Depoimentos</a>
+      <a href="#duvidas" class="mobile-nav__link">Dúvidas</a>
+      <a href="#agendamento" class="mobile-nav__link">Contato</a>
+    </nav>
+
+    <div class="mobile-nav__footer">
+      <button type="button" class="btn btn--primary" id="open-booking-mobile">
+        Agendar avaliação
+      </button>
+      <p class="mobile-nav__address">
+        Rua Melo Alves, 482 — Jardins, São Paulo<br>
+        WhatsApp: (11) 99842-7100
+      </p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
