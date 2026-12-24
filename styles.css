@@ -1,10 +1,7 @@
-/* ==========================================================================
-   Clínica Sèra — Estética Avançada
-   Design System & Editorial Layout (Vanilla CSS)
-   ========================================================================== */
+/* Clínica Sèra: estilos da landing page */
 
 :root {
-  /* Palette — Warm Alabaster, Travertine & Terracotta-Bronze */
+  /* Paleta: alabastro, travertino e bronze terracota */
   --bg: #FAF7F2;
   --bg-alt: #F1EAE0;
   --surface: #FFFDF9;
@@ -20,7 +17,7 @@
   --border: rgba(31, 26, 23, 0.11);
   --border-strong: rgba(31, 26, 23, 0.2);
 
-  /* Layered Warm Elevation */
+  /* Sombras */
   --shadow-sm: 0 1px 2px rgba(31, 26, 23, 0.04), 0 4px 12px rgba(31, 26, 23, 0.03);
   --shadow-md: 0 4px 12px rgba(31, 26, 23, 0.05), 0 16px 36px rgba(31, 26, 23, 0.06);
   --shadow-lg: 0 12px 32px rgba(31, 26, 23, 0.08), 0 32px 72px rgba(31, 26, 23, 0.1);
@@ -29,7 +26,7 @@
   --font-display: 'Cormorant Garamond', 'Didot', 'Bodoni MT', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  /* Radii & Spacing */
+  /* Raios e espaçamento */
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -869,7 +866,7 @@ ol {
   color: var(--ink-muted);
 }
 
-/* FAQ Accordion — Modern Web Guidance */
+/* FAQ */
 .faq-layout {
   display: grid;
   grid-template-columns: 1fr;
@@ -1280,7 +1277,7 @@ ol {
   min-height: 1.2em;
 }
 
-/* Native <dialog> — Modal & Mobile Drawer (Modern Web Guidance) */
+/* Dialogs: agendamento e menu móvel */
 dialog:modal {
   overscroll-behavior: contain;
 }

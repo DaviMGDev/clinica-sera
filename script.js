@@ -1,9 +1,7 @@
 (() => {
   'use strict';
 
-  /* ========================================================================
-     1. Top-Layer Dialog Exit Animation Helpers (Modern Web Guidance)
-     ======================================================================== */
+  /* 1. Top-Layer Dialog Exit Animation Helpers */
   let supportsDisplayTransition;
   function canTransitionDisplay() {
     if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
@@ -41,9 +39,7 @@
     dialog.close();
   }
 
-  /* ========================================================================
-     2. Accessible Form Validation & ARIA Synchronization
-     ======================================================================== */
+  /* 2. Accessible Form Validation & ARIA Synchronization */
   const linkError = (el, shown) => {
     const errorId = el.dataset.error;
     if (!errorId) return;
@@ -220,9 +216,7 @@
     true
   );
 
-  /* ========================================================================
-     3. Date Minimum & Brazilian Phone Formatter
-     ======================================================================== */
+  /* 3. Date Minimum & Brazilian Phone Formatter */
   const now = new Date();
   const localToday = [
     now.getFullYear(),
@@ -254,9 +248,7 @@
     });
   });
 
-  /* ========================================================================
-     4. Treatments Category Filter
-     ======================================================================== */
+  /* 4. Treatments Category Filter */
   const filterButtons = document.querySelectorAll('.filter-btn');
   const treatmentCards = document.querySelectorAll('#treatments-grid .treatment-card');
   const treatmentsStatus = document.getElementById('treatments-status');
@@ -286,9 +278,7 @@
     });
   });
 
-  /* ========================================================================
-     5. Native Dialogs (Booking Modal & Mobile Drawer)
-     ======================================================================== */
+  /* 5. Native Dialogs (Booking Modal & Mobile Drawer) */
   const bookingDialog = document.getElementById('booking-dialog');
   const mobileNavDialog = document.getElementById('mobile-nav-dialog');
   const modalForm = document.getElementById('modal-booking-form');
@@ -398,9 +388,7 @@
     });
   }
 
-  /* ========================================================================
-     6. Booking Submission, Protocol Summary & WhatsApp Copy
-     ======================================================================== */
+  /* 6. Booking Submission, Protocol Summary & WhatsApp Copy */
   const formatDatePtBr = (isoDate) => {
     const [year, month, day] = isoDate.split('-');
     if (!year || !month || !day) return isoDate;
